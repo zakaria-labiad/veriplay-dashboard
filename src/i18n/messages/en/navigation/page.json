@@ -1,0 +1,16 @@
+{
+  "dashboard": "Dashboard",
+  "players": "Players",
+  "managers": "Managers",
+  "attendances": "Attendances",
+  "matches": "Matches",
+  "settings": "Settings",
+  "today": "Today",
+  "matchesCalendar": "Matches calendar",
+  "users": "Users",
+  "import": "Import",
+  "details": "Details",
+  "overview": "Overview",
+  "attendance": "Attendance",
+  "timeline": "Timeline"
+}

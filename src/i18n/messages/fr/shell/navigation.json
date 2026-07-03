@@ -1,0 +1,18 @@
+{
+  "attendanceManagement": "Gestion des presences",
+  "accountMenu": "Ouvrir le menu du compte",
+  "openNavigation": "Ouvrir la navigation",
+  "collapseNavigation": "Reduire la barre laterale",
+  "expandNavigation": "Agrandir la barre laterale",
+  "navigation": "navigation",
+  "signOut": "Se deconnecter",
+  "signingOut": "Deconnexion",
+  "language": "Langue",
+  "breadcrumb": "Fil d'Ariane",
+  "roles": {
+    "Admin": "Admin",
+    "SubAdmin": "Sous-administrateur",
+    "Manager": "Manager",
+    "Player": "Joueur"
+  }
+}

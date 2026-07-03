@@ -1,0 +1,18 @@
+{
+  "start": "البداية",
+  "middle": "المنتصف",
+  "end": "النهاية",
+  "valid": "صالح",
+  "suspicious": "مشبوه",
+  "rejected": "مرفوض",
+  "completed": "مكتمل",
+  "missing": "ناقص",
+  "pending": "معلق",
+  "approved": "مقبول",
+  "reviewRejected": "مرفوض",
+  "matchCompletionTitle": "الحضور حسب المباراة",
+  "validationTrendTitle": "جودة الأدلة",
+  "checkpointTitle": "نقاط الحضور",
+  "reviewTitle": "حالة المراجعة",
+  "noData": "لا توجد بيانات"
+}

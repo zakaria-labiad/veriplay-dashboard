@@ -1,0 +1,12 @@
+{
+  "qr": {
+    "show": "عرض رمز QR للحضور",
+    "title": "رمز QR للحضور",
+    "generating": "جار إنشاء QR...",
+    "generatePrompt": "فتح النافذة لإنشاء رمز QR.",
+    "unableToGenerate": "تعذر إنشاء QR",
+    "expiresAt": "ينتهي في {time}",
+    "regenerate": "إعادة إنشاء QR",
+    "regenerating": "جار الإنشاء..."
+  }
+}

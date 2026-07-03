@@ -1,0 +1,42 @@
+{
+  "title": "Utilisateurs administratifs",
+  "search": "Rechercher des utilisateurs administratifs",
+  "addSubAdmin": "Ajouter un sous-administrateur",
+  "createSubAdmin": "Créer un sous-administrateur",
+  "editUser": "Modifier l’utilisateur administratif",
+  "created": "Créé le",
+  "openActions": "Ouvrir les actions de l’utilisateur",
+  "deleteConfirm": "Supprimer {name} ? Ce compte perdra immédiatement son accès.",
+  "unableToLoad": "Impossible de charger les utilisateurs administratifs",
+  "unableToDelete": "Impossible de supprimer l’utilisateur administratif",
+  "noneFound": "Aucun utilisateur administratif trouvé",
+  "noSubAdmins": "Aucun sous-administrateur",
+  "noSubAdminsDescription": "Créez un sous-administrateur pour déléguer le travail administratif.",
+  "tryDifferentSearch": "Essayez un autre terme de recherche.",
+  "notFound": "Utilisateur administratif introuvable",
+  "tabs": {
+    "overview": "Aperçu",
+    "attendance": "Présences",
+    "players": "Joueurs",
+    "matches": "Matchs",
+    "managers": "Managers"
+  },
+  "roles": {
+    "Admin": "Administrateur",
+    "SubAdmin": "Sous-administrateur"
+  },
+  "checkpoint": "Point de contrôle",
+  "decision": "Décision",
+  "reviewedAt": "Examiné le",
+  "decisions": {
+    "Approved": "Approuvé",
+    "Rejected": "Rejeté"
+  },
+  "viewMatch": "Voir le match",
+  "unableToLoadAttendance": "Impossible de charger les décisions de présence",
+  "unableToLoadActivity": "Impossible de charger l’activité administrative",
+  "noAttendanceReviews": "Aucune présence approuvée ou rejetée",
+  "noPlayersCreated": "Aucun joueur créé par cet utilisateur",
+  "noMatchesCreated": "Aucun match créé par cet utilisateur",
+  "noManagersCreated": "Aucun manager créé par cet utilisateur"
+}

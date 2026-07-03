@@ -1,0 +1,16 @@
+{
+  "attendanceManagement": "Attendance Management",
+  "accountMenu": "Open account menu",
+  "openNavigation": "Open navigation",
+  "navigation": "navigation",
+  "signOut": "Sign out",
+  "signingOut": "Signing out",
+  "language": "Language",
+  "breadcrumb": "Breadcrumb",
+  "roles": {
+    "Admin": "Admin",
+    "SubAdmin": "Sub-admin",
+    "Manager": "Manager",
+    "Player": "Player"
+  }
+}

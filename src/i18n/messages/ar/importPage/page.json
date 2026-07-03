@@ -1,0 +1,11 @@
+{
+  "rowsFrom": "{count} صفوف من {fileName}",
+  "noImportFileLoaded": "لم يتم تحميل ملف استيراد",
+  "noFileSelected": "لم يتم تحديد ملف",
+  "chooseCsvOrExcel": "ارجع واختر ملف CSV أو Excel.",
+  "requiredRows": "يجب أن تحتوي الصفوف المحددة المطلوبة على قيمة في كل سجل مستورد.",
+  "selected": "{count} محدد",
+  "selectAllRows": "تحديد كل صفوف الاستيراد",
+  "selectRow": "تحديد صف الاستيراد {row}",
+  "unableToImport": "تعذر استيراد البيانات."
+}

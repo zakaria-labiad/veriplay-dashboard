@@ -1,0 +1,31 @@
+{
+  "Admin": {
+    "title": "Administrators",
+    "singular": "administrator"
+  },
+  "SubAdmin": {
+    "title": "Sub-admins",
+    "singular": "sub-admin"
+  },
+  "Manager": {
+    "title": "المديرون",
+    "singular": "مدير"
+  },
+  "Player": {
+    "title": "اللاعبون",
+    "singular": "لاعب"
+  },
+  "search": "بحث {title}",
+  "add": "إضافة {singular}",
+  "create": "إنشاء {singular}",
+  "edit": "تعديل {singular}",
+  "save": "حفظ {singular}",
+  "unableToLoad": "تعذر تحميل {title}",
+  "unableToSave": "تعذر حفظ {singular}",
+  "unableToDelete": "تعذر حذف المستخدم",
+  "noneFound": "لم يتم العثور على {title}",
+  "tryDifferentSearch": "جرب عبارة بحث مختلفة.",
+  "openActions": "فتح إجراءات المستخدم",
+  "unableToResetPassword": "تعذرت إعادة تعيين كلمة المرور",
+  "moroccanPhoneHint": "أدخل رقم هاتف مغربي بالصيغة 06XXXXXXXX أو 07XXXXXXXX."
+}

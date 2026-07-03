@@ -1,0 +1,12 @@
+{
+  "qr": {
+    "show": "Show attendance QR code",
+    "title": "Attendance QR code",
+    "generating": "Generating QR...",
+    "generatePrompt": "Open the dialog to generate a QR code.",
+    "unableToGenerate": "Unable to generate QR",
+    "expiresAt": "Expires at {time}",
+    "regenerate": "Regenerate QR",
+    "regenerating": "Generating..."
+  }
+}

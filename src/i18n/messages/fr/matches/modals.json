@@ -1,0 +1,12 @@
+{
+  "qr": {
+    "show": "Afficher le QR code de presence",
+    "title": "QR code de presence",
+    "generating": "Generation du QR...",
+    "generatePrompt": "Ouvrez la fenetre pour generer un QR code.",
+    "unableToGenerate": "Impossible de generer le QR",
+    "expiresAt": "Expire a {time}",
+    "regenerate": "Regenerer le QR",
+    "regenerating": "Generation..."
+  }
+}

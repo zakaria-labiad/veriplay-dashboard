@@ -1,0 +1,11 @@
+{
+  "rowsFrom": "{count} lignes depuis {fileName}",
+  "noImportFileLoaded": "Aucun fichier d'import charge",
+  "noFileSelected": "Aucun fichier selectionne",
+  "chooseCsvOrExcel": "Revenez en arriere et choisissez un fichier CSV ou Excel.",
+  "requiredRows": "Les lignes selectionnees requises doivent avoir une valeur dans chaque enregistrement importe.",
+  "selected": "{count} selectionne(s)",
+  "selectAllRows": "Selectionner toutes les lignes importees",
+  "selectRow": "Selectionner la ligne importee {row}",
+  "unableToImport": "Impossible d'importer les donnees."
+}

@@ -1,0 +1,14 @@
+{
+  "opponent": "Opponent",
+  "dateAndTime": "Date & Time",
+  "date": "Date",
+  "time": "Time",
+  "manager": "Manager",
+  "players": "Players",
+  "status": "Status",
+  "statuses": {
+    "notYet": "Not yet",
+    "inProgress": "In progress",
+    "played": "Played"
+  }
+}

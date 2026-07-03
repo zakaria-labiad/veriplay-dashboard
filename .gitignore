@@ -1,0 +1,35 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Next.js and build output
+.next/
+out/
+build/
+dist/
+
+# Tooling output
+*.tsbuildinfo
+.eslintcache
+.cache/
+coverage/
+
+# Runtime files
+*.log
+*.pid
+next-dev.*
+
+# Deployment
+.vercel/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+

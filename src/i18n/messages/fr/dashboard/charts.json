@@ -1,0 +1,18 @@
+{
+  "start": "Début",
+  "middle": "Mi-temps",
+  "end": "Fin",
+  "valid": "Valide",
+  "suspicious": "Suspecte",
+  "rejected": "Rejetée",
+  "completed": "Complété",
+  "missing": "Manquant",
+  "pending": "En attente",
+  "approved": "Approuvé",
+  "reviewRejected": "Rejeté",
+  "matchCompletionTitle": "Présence par match",
+  "validationTrendTitle": "Qualité des preuves",
+  "checkpointTitle": "Pointages",
+  "reviewTitle": "État des validations",
+  "noData": "Aucune donnée"
+}

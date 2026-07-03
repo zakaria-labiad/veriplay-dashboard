@@ -1,0 +1,14 @@
+{
+  "opponent": "الخصم",
+  "dateAndTime": "التاريخ والوقت",
+  "date": "التاريخ",
+  "time": "الوقت",
+  "manager": "مدير",
+  "players": "اللاعبون",
+  "status": "الحالة",
+  "statuses": {
+    "notYet": "ليس بعد",
+    "inProgress": "قيد التنفيذ",
+    "played": "لعبت"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "Admin": {
+    "title": "Administrateurs",
+    "singular": "administrateur"
+  },
+  "SubAdmin": {
+    "title": "Sous-administrateurs",
+    "singular": "sous-administrateur"
+  },
+  "Manager": {
+    "title": "Managers",
+    "singular": "manager"
+  },
+  "Player": {
+    "title": "Joueurs",
+    "singular": "joueur"
+  },
+  "search": "Rechercher {title}",
+  "add": "Ajouter {singular}",
+  "create": "Creer {singular}",
+  "edit": "Modifier {singular}",
+  "save": "Enregistrer {singular}",
+  "unableToLoad": "Impossible de charger {title}",
+  "unableToSave": "Impossible d'enregistrer {singular}",
+  "unableToDelete": "Impossible de supprimer l'utilisateur",
+  "noneFound": "Aucun {title} trouve",
+  "tryDifferentSearch": "Essayez un autre terme de recherche.",
+  "openActions": "Ouvrir les actions utilisateur",
+  "unableToResetPassword": "Impossible de reinitialiser le mot de passe",
+  "moroccanPhoneHint": "Entrez un numero mobile marocain au format 06XXXXXXXX ou 07XXXXXXXX."
+}

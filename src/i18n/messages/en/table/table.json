@@ -1,0 +1,12 @@
+{
+  "searchAria": "Search {title}",
+  "filterAria": "Filter {title}",
+  "refreshAria": "Refresh {title}",
+  "importAria": "Import {title}",
+  "exportAria": "Export {title}",
+  "showing": "Showing {from} to {to} of {total}",
+  "rowsPerPage": "Rows per page",
+  "previousPage": "Go to previous page",
+  "nextPage": "Go to next page",
+  "pageOf": "Page {page} of {totalPages}"
+}

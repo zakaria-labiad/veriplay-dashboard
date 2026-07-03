@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "fullName": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "phoneNumber": "Phone number",
+    "address": "Address",
+    "status": "Status"
+  }
+}

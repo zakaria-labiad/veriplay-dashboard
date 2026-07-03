@@ -1,0 +1,18 @@
+{
+  "start": "Start",
+  "middle": "Middle",
+  "end": "End",
+  "valid": "Valid",
+  "suspicious": "Suspicious",
+  "rejected": "Rejected",
+  "completed": "Completed",
+  "missing": "Missing",
+  "pending": "Pending",
+  "approved": "Approved",
+  "reviewRejected": "Rejected",
+  "matchCompletionTitle": "Attendance by match",
+  "validationTrendTitle": "Evidence quality",
+  "checkpointTitle": "Checkpoints",
+  "reviewTitle": "Review status",
+  "noData": "No data"
+}

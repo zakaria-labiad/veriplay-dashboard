@@ -1,0 +1,15 @@
+{
+  "active": "Actif",
+  "inactive": "Inactif",
+  "attended": "Present",
+  "loading": "Chargement",
+  "loadingPage": "Chargement de la page",
+  "loadingTable": "Chargement du tableau",
+  "loadingTableData": "Chargement des donnees du tableau",
+  "preparing": "Preparation",
+  "signedOut": "Deconnecte",
+  "unavailable": "Indisponible",
+  "none": "Aucun",
+  "all": "Tous",
+  "allStatuses": "Tous les statuts"
+}

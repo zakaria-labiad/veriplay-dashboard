@@ -1,0 +1,14 @@
+{
+  "opponent": "Adversaire",
+  "dateAndTime": "Date et heure",
+  "date": "Date",
+  "time": "Heure",
+  "manager": "Manager",
+  "players": "Joueurs",
+  "status": "Statut",
+  "statuses": {
+    "notYet": "Pas encore",
+    "inProgress": "En cours",
+    "played": "Joue"
+  }
+}

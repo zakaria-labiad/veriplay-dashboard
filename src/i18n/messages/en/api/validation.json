@@ -1,0 +1,7 @@
+{
+  "thisField": "This field",
+  "lessThanOrEqual": "{field} must be {value} or less.",
+  "greaterThanOrEqual": "{field} must be at least {value}.",
+  "required": "{field} is required.",
+  "invalid": "{field} has an invalid value."
+}

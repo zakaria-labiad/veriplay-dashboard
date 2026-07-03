@@ -1,0 +1,15 @@
+{
+  "active": "Active",
+  "inactive": "Inactive",
+  "attended": "Attended",
+  "loading": "Loading",
+  "loadingPage": "Loading page",
+  "loadingTable": "Loading table",
+  "loadingTableData": "Loading table data",
+  "preparing": "Preparing",
+  "signedOut": "Signed out",
+  "unavailable": "Unavailable",
+  "none": "None",
+  "all": "All",
+  "allStatuses": "All statuses"
+}

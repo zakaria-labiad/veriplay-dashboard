@@ -1,0 +1,28 @@
+{
+  "week": "الأسبوع",
+  "month": "الشهر",
+  "today": "اليوم",
+  "previousWeek": "الأسبوع السابق",
+  "nextWeek": "الأسبوع القادم",
+  "jumpToDate": "الانتقال إلى تاريخ",
+  "calendarOptions": "خيارات عرض التقويم",
+  "schedule": "جدول مباريات اليوم",
+  "noMatchesToday": "لا توجد مباريات اليوم",
+  "viewDetails": "عرض تفاصيل VeriPlay ضد {opponent}",
+  "viewAt": "عرض VeriPlay ضد {opponent} في {time}",
+  "versusShort": "ضد {opponent}",
+  "openStadiumLocation": "فتح موقع الملعب",
+  "manager": "المدير: {manager}",
+  "players": "{label}: {count}",
+  "playerSingular": "لاعب",
+  "playerPlural": "اللاعبون",
+  "weekdays": {
+    "monday": "الإثنين",
+    "tuesday": "الثلاثاء",
+    "wednesday": "الأربعاء",
+    "thursday": "الخميس",
+    "friday": "الجمعة",
+    "saturday": "السبت",
+    "sunday": "الأحد"
+  }
+}

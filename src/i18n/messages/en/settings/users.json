@@ -1,0 +1,42 @@
+{
+  "title": "Administrative users",
+  "search": "Search administrative users",
+  "addSubAdmin": "Add sub-admin",
+  "createSubAdmin": "Create sub-admin",
+  "editUser": "Edit administrative user",
+  "created": "Created",
+  "openActions": "Open administrative user actions",
+  "deleteConfirm": "Delete {name}? This account will immediately lose access.",
+  "unableToLoad": "Unable to load administrative users",
+  "unableToDelete": "Unable to delete administrative user",
+  "noneFound": "No administrative users found",
+  "noSubAdmins": "No sub-admins yet",
+  "noSubAdminsDescription": "Create a sub-admin to delegate administrative work.",
+  "tryDifferentSearch": "Try a different search term.",
+  "notFound": "Administrative user not found",
+  "tabs": {
+    "overview": "Overview",
+    "attendance": "Attendance",
+    "players": "Players",
+    "matches": "Matches",
+    "managers": "Managers"
+  },
+  "roles": {
+    "Admin": "Admin",
+    "SubAdmin": "Sub-admin"
+  },
+  "checkpoint": "Checkpoint",
+  "decision": "Decision",
+  "reviewedAt": "Reviewed at",
+  "decisions": {
+    "Approved": "Approved",
+    "Rejected": "Rejected"
+  },
+  "viewMatch": "View match",
+  "unableToLoadAttendance": "Unable to load attendance reviews",
+  "unableToLoadActivity": "Unable to load administrative activity",
+  "noAttendanceReviews": "No approved or rejected attendance records",
+  "noPlayersCreated": "No players created by this user",
+  "noMatchesCreated": "No matches created by this user",
+  "noManagersCreated": "No managers created by this user"
+}

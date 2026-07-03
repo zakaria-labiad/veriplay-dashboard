@@ -1,0 +1,14 @@
+{
+  "matchDate": "Match date",
+  "startTime": "Start time",
+  "endTime": "End time",
+  "stadiumLocation": "Stadium location",
+  "pasteGoogleMapsUrl": "Paste Google Maps URL",
+  "openGoogleMaps": "Open Google Maps",
+  "searchManagers": "Search managers...",
+  "noManagerFound": "No manager found.",
+  "minPlayers": "Min players",
+  "maxPlayers": "Max players",
+  "invalidMapsUrl": "Paste a full Google Maps URL containing the stadium coordinates.",
+  "unassigned": "Unassigned"
+}

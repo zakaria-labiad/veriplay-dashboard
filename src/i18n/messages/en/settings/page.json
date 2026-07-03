@@ -1,0 +1,12 @@
+{
+  "title": "Settings",
+  "sections": {
+    "general": "General"
+  },
+  "cards": {
+    "users": {
+      "title": "Users",
+      "description": "Manage users, roles, and access."
+    }
+  }
+}

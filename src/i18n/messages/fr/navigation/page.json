@@ -1,0 +1,16 @@
+{
+  "dashboard": "Tableau de bord",
+  "players": "Joueurs",
+  "managers": "Managers",
+  "attendances": "Presences",
+  "matches": "Matchs",
+  "settings": "Parametres",
+  "today": "Aujourd'hui",
+  "matchesCalendar": "Calendrier des matchs",
+  "users": "Utilisateurs",
+  "import": "Import",
+  "details": "Details",
+  "overview": "Vue generale",
+  "attendance": "Presence",
+  "timeline": "Chronologie"
+}

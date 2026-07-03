@@ -1,0 +1,42 @@
+{
+  "title": "المستخدمون الإداريون",
+  "search": "البحث عن مستخدمين إداريين",
+  "addSubAdmin": "إضافة مسؤول فرعي",
+  "createSubAdmin": "إنشاء مسؤول فرعي",
+  "editUser": "تعديل المستخدم الإداري",
+  "created": "تاريخ الإنشاء",
+  "openActions": "فتح إجراءات المستخدم الإداري",
+  "deleteConfirm": "حذف {name}؟ سيفقد هذا الحساب الوصول فوراً.",
+  "unableToLoad": "تعذر تحميل المستخدمين الإداريين",
+  "unableToDelete": "تعذر حذف المستخدم الإداري",
+  "noneFound": "لم يتم العثور على مستخدمين إداريين",
+  "noSubAdmins": "لا يوجد مسؤولون فرعيون",
+  "noSubAdminsDescription": "أنشئ مسؤولاً فرعياً لتفويض العمل الإداري.",
+  "tryDifferentSearch": "جرّب عبارة بحث مختلفة.",
+  "notFound": "لم يتم العثور على المستخدم الإداري",
+  "tabs": {
+    "overview": "نظرة عامة",
+    "attendance": "الحضور",
+    "players": "اللاعبون",
+    "matches": "المباريات",
+    "managers": "المديرون"
+  },
+  "roles": {
+    "Admin": "مسؤول",
+    "SubAdmin": "مسؤول فرعي"
+  },
+  "checkpoint": "نقطة التحقق",
+  "decision": "القرار",
+  "reviewedAt": "تاريخ المراجعة",
+  "decisions": {
+    "Approved": "مقبول",
+    "Rejected": "مرفوض"
+  },
+  "viewMatch": "عرض المباراة",
+  "unableToLoadAttendance": "تعذر تحميل مراجعات الحضور",
+  "unableToLoadActivity": "تعذر تحميل النشاط الإداري",
+  "noAttendanceReviews": "لا توجد سجلات حضور مقبولة أو مرفوضة",
+  "noPlayersCreated": "لم ينشئ هذا المستخدم أي لاعبين",
+  "noMatchesCreated": "لم ينشئ هذا المستخدم أي مباريات",
+  "noManagersCreated": "لم ينشئ هذا المستخدم أي مديرين"
+}

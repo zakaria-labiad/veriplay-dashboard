@@ -1,0 +1,31 @@
+{
+  "Admin": {
+    "title": "Administrators",
+    "singular": "administrator"
+  },
+  "SubAdmin": {
+    "title": "Sub-admins",
+    "singular": "sub-admin"
+  },
+  "Manager": {
+    "title": "Managers",
+    "singular": "manager"
+  },
+  "Player": {
+    "title": "Players",
+    "singular": "player"
+  },
+  "search": "Search {title}",
+  "add": "Add {singular}",
+  "create": "Create {singular}",
+  "edit": "Edit {singular}",
+  "save": "Save {singular}",
+  "unableToLoad": "Unable to load {title}",
+  "unableToSave": "Unable to save {singular}",
+  "unableToDelete": "Unable to delete user",
+  "noneFound": "No {title} found",
+  "tryDifferentSearch": "Try a different search term.",
+  "openActions": "Open user actions",
+  "unableToResetPassword": "Unable to reset password",
+  "moroccanPhoneHint": "Enter a Moroccan mobile number in the format 06XXXXXXXX or 07XXXXXXXX."
+}

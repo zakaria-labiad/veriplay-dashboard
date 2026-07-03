@@ -1,0 +1,12 @@
+{
+  "searchAria": "بحث {title}",
+  "filterAria": "تصفية {title}",
+  "refreshAria": "تحديث {title}",
+  "importAria": "استيراد {title}",
+  "exportAria": "تصدير {title}",
+  "showing": "عرض {from} إلى {to} من {total}",
+  "rowsPerPage": "صفوف لكل صفحة",
+  "previousPage": "الانتقال إلى الصفحة السابقة",
+  "nextPage": "الانتقال إلى الصفحة التالية",
+  "pageOf": "الصفحة {page} من {totalPages}"
+}

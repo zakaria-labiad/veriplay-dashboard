@@ -1,0 +1,18 @@
+{
+  "attendanceManagement": "إدارة الحضور",
+  "accountMenu": "فتح قائمة الحساب",
+  "openNavigation": "فتح التنقل",
+  "collapseNavigation": "طي الشريط الجانبي",
+  "expandNavigation": "توسيع الشريط الجانبي",
+  "navigation": "التنقل",
+  "signOut": "تسجيل الخروج",
+  "signingOut": "جار تسجيل الخروج",
+  "language": "اللغة",
+  "breadcrumb": "مسار التنقل",
+  "roles": {
+    "Admin": "مسؤول",
+    "SubAdmin": "مسؤول فرعي",
+    "Manager": "مدير",
+    "Player": "لاعب"
+  }
+}

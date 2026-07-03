@@ -1,0 +1,14 @@
+{
+  "matchDate": "تاريخ المباراة",
+  "startTime": "وقت البداية",
+  "endTime": "وقت النهاية",
+  "stadiumLocation": "موقع الملعب",
+  "pasteGoogleMapsUrl": "لصق رابط خرائط Google",
+  "openGoogleMaps": "فتح خرائط Google",
+  "searchManagers": "بحث عن المديرين...",
+  "noManagerFound": "لم يتم العثور على مدير.",
+  "minPlayers": "الحد الأدنى للاعبين",
+  "maxPlayers": "الحد الأقصى للاعبين",
+  "invalidMapsUrl": "الصق رابط خرائط Google كاملا يحتوي على إحداثيات الملعب.",
+  "unassigned": "غير معين"
+}

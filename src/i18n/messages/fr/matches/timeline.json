@@ -1,0 +1,28 @@
+{
+  "week": "Semaine",
+  "month": "Mois",
+  "today": "Aujourd'hui",
+  "previousWeek": "Semaine precedente",
+  "nextWeek": "Semaine suivante",
+  "jumpToDate": "Aller a une date",
+  "calendarOptions": "Options d'affichage du calendrier",
+  "schedule": "Calendrier des matchs du jour",
+  "noMatchesToday": "Aucun match aujourd'hui",
+  "viewDetails": "Voir les details de VeriPlay contre {opponent}",
+  "viewAt": "Voir VeriPlay contre {opponent} a {time}",
+  "versusShort": "contre {opponent}",
+  "openStadiumLocation": "Ouvrir le lieu du stade",
+  "manager": "Manager : {manager}",
+  "players": "{count} {label}",
+  "playerSingular": "Joueur",
+  "playerPlural": "Joueurs",
+  "weekdays": {
+    "monday": "Lundi",
+    "tuesday": "Mardi",
+    "wednesday": "Mercredi",
+    "thursday": "Jeudi",
+    "friday": "Vendredi",
+    "saturday": "Samedi",
+    "sunday": "Dimanche"
+  }
+}

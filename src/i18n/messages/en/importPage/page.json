@@ -1,0 +1,11 @@
+{
+  "rowsFrom": "{count} rows from {fileName}",
+  "noImportFileLoaded": "No import file loaded",
+  "noFileSelected": "No file selected",
+  "chooseCsvOrExcel": "Go back and choose a CSV or Excel file.",
+  "requiredRows": "Required selected rows must have a value in every imported record.",
+  "selected": "{count} selected",
+  "selectAllRows": "Select all import rows",
+  "selectRow": "Select import row {row}",
+  "unableToImport": "Unable to import data."
+}

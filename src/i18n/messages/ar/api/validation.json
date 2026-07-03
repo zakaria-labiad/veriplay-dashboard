@@ -1,0 +1,7 @@
+{
+  "thisField": "هذا الحقل",
+  "lessThanOrEqual": "يجب أن يكون {field} {value} أو أقل.",
+  "greaterThanOrEqual": "يجب أن يكون {field} على الأقل {value}.",
+  "required": "{field} مطلوب.",
+  "invalid": "قيمة {field} غير صالحة."
+}

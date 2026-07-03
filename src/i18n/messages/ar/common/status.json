@@ -1,0 +1,15 @@
+{
+  "active": "نشط",
+  "inactive": "غير نشط",
+  "attended": "حاضر",
+  "loading": "جار التحميل",
+  "loadingPage": "جار تحميل الصفحة",
+  "loadingTable": "جار تحميل الجدول",
+  "loadingTableData": "جار تحميل بيانات الجدول",
+  "preparing": "جار التحضير",
+  "signedOut": "تم تسجيل الخروج",
+  "unavailable": "غير متاح",
+  "none": "لا شيء",
+  "all": "الكل",
+  "allStatuses": "كل الحالات"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Parametres",
+  "sections": {
+    "general": "General"
+  },
+  "cards": {
+    "users": {
+      "title": "Utilisateurs",
+      "description": "Gerer les utilisateurs, les roles et les acces."
+    }
+  }
+}
